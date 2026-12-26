@@ -4,7 +4,7 @@ url: "https://whely.github.io"
 baseurl: ""
 lang: en
 timezone: Europe/Moscow
-github_username: Wheely
+github_username: Whely
 
 theme: minima
 show_excerpts: false
