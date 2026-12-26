@@ -1,10 +1,10 @@
-title: whely
+title: wheely
 description: "«Yeah, we're doing it. We're doing it. And I'm sure you're enjoying this as much as I am»"
 url: "https://whely.github.io"
 baseurl: ""
 lang: en
 timezone: Europe/Moscow
-github_username: Whely
+github_username: Wheely
 
 theme: minima
 show_excerpts: false
