@@ -37,12 +37,20 @@ git push
 
 ### Быстро создать заготовку поста
 
+В PowerShell:
+
 ```powershell
 .\new-post.ps1 "Заголовок поста" "slug-posta"
 ```
 
+В Git Bash (MINGW64):
+
+```bash
+./new-post.sh "Заголовок поста" "slug-posta"
+```
+
 Слаг можно не указывать — для русского заголовка он сделается транслитом:
-`.\new-post.ps1 "Почему ИИ меняет всё"` создаст `_posts/ГГГГ-ММ-ДД-pochemu-ii-menyaet-vse.md`.
+`./new-post.sh "Почему ИИ меняет всё"` создаст `_posts/ГГГГ-ММ-ДД-pochemu-ii-menyaet-vse.md`.
 
 ## Картинки
 
