@@ -4,4 +4,4 @@ title: "{{TITLE}}"
 date: {{DATE}}
 ---
 
-Напиши здесь текст поста.
+Write your post here.

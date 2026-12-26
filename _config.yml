@@ -1,8 +1,8 @@
 title: whely
-description: "Заметки об ИИ, технологиях и обо всём, о чём хочется подумать вслух"
+description: "Notes on AI, technology, and everything else worth thinking out loud about"
 url: "https://whely.github.io"
 baseurl: ""
-lang: ru
+lang: en
 timezone: Europe/Moscow
 github_username: Whely
 
@@ -10,7 +10,7 @@ theme: minima
 show_excerpts: false
 
 minima:
-  date_format: "%d.%m.%Y"
+  date_format: "%b %-d, %Y"
 
 plugins:
   - jekyll-feed

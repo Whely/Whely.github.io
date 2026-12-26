@@ -1,4 +1,4 @@
 ---
 layout: home
-list_title: Записи
+list_title: Posts
 ---

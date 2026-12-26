@@ -1,11 +1,11 @@
 ---
 layout: page
-title: О блоге
+title: About
 permalink: /about/
 ---
 
-Привет! Это личный блог [whely](https://github.com/Whely).
+Hi! This is the personal blog of [whely](https://github.com/Whely).
 
-Здесь я пишу заметки об ИИ, технологиях и обо всём, о чём хочется подумать вслух.
+Here I write notes on AI, technology, and everything else worth thinking out loud about.
 
-Блог сделан на [Jekyll](https://jekyllrb.com/) с темой [minima](https://github.com/jekyll/minima) и хостится бесплатно на GitHub Pages.
+Built with [Jekyll](https://jekyllrb.com/) and the [minima](https://github.com/jekyll/minima) theme. Hosted for free on GitHub Pages.
