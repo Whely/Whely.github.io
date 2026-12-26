@@ -1,0 +1,17 @@
+title: whely
+description: "Заметки об ИИ, технологиях и обо всём, о чём хочется подумать вслух"
+url: "https://whely.github.io"
+baseurl: ""
+lang: ru
+timezone: Europe/Moscow
+github_username: Whely
+
+theme: minima
+show_excerpts: false
+
+minima:
+  date_format: "%d.%m.%Y"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
