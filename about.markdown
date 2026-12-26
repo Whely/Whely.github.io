@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-Hi! This is the personal blog of [whely](https://github.com/Whely).
+Hi! This is the personal blog of [wheely](https://github.com/Whely).
 
 Here I write notes on AI, technology, and everything else worth thinking out loud about.
 
